@@ -1,0 +1,25 @@
+:root {
+    --bg: #f3efff;
+    --text: #1a1a1a;
+    --card-bg: #ffffff;
+    --accent: #7a4dff;
+    /* LOCKED PURPLE */
+    --accent-soft: rgba(122, 77, 255, .15);
+    --shadow: 0 20px 40px rgba(122, 77, 255, .18);
+}
+
+/* DARK MODE */
+body.dark {
+    --bg: #0e0e13;
+    --text: #f2f2f7;
+    --card-bg: #1a1a22;
+    --accent: #8b6bff;
+    --accent-soft: rgba(139, 107, 255, .2);
+    --shadow: 0 20px 40px rgba(139, 107, 255, .25);
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: background .3s ease, color .3s ease;
+}
